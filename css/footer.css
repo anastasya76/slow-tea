@@ -1,0 +1,9 @@
+.footer {
+    min-height: 104px;
+    display: flex;
+    align-items: center;
+    gap: 38px;
+    padding: 0 10px;
+    border-top: 1px solid #d8cfc2;
+    margin-top: 3px;
+}
