@@ -63,3 +63,21 @@ a {
     font-size: 16px;
     margin-top: -2px;
 }
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    height: 100%;
+    white-space: nowrap;
+}
+
+.navigation a {
+    font-size: 18px;
+    padding: 12px 0;
+}
+
+.navigation a:hover,
+.navigation .active {
+    border-bottom: 2px solid #333426;
+}
