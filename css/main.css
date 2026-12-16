@@ -8,7 +8,7 @@
 .hero {
     height: 364px;
     border-radius: 0 18px 18px 18px;
-    background-image: linear-gradient(90deg, rgba(242, 234, 220, 0.97) 0%, rgba(242, 234, 220, 0.82) 31%, rgba(242, 234, 220, 0) 58%), url("images/hero-tea.jpg");
+    background-image: linear-gradient(90deg, rgba(242, 234, 220, 0.97) 0%, rgba(242, 234, 220, 0.82) 31%, rgba(242, 234, 220, 0) 58%), url("../images/hero-tea.jpg");
     background-size: cover;
     background-position: center;
     position: relative;
@@ -27,4 +27,51 @@
     border-radius: 24px;
     padding: 8px 18px;
     font-size: 18px;
+}
+
+.hero h1 {
+    color: #414331;
+    font-size: 57px;
+    line-height: 0.95;
+    font-weight: normal;
+    margin-top: 14px;
+}
+
+.hero-copy p {
+    font-size: 23px;
+    font-style: italic;
+    line-height: 1.25;
+    margin-top: 16px;
+}
+
+.button {
+    display: inline-block;
+    background: #596044;
+    color: #f8f2e8;
+    border-radius: 28px;
+    padding: 13px 28px;
+    margin-top: 24px;
+    font-size: 19px;
+    transition: background 0.2s;
+}
+
+.button:hover {
+    background: #3f472e;
+}
+
+.dots {
+    display: flex;
+    gap: 24px;
+    margin-top: 25px;
+}
+
+.dots i {
+    width: 13px;
+    height: 13px;
+    border: 1px solid #777966;
+    border-radius: 50%;
+}
+
+.dots i:first-child {
+    background: #596044;
 }
