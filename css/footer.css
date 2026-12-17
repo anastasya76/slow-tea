@@ -1,3 +1,34 @@
+.quote {
+    height: 326px;
+    border: 1px solid #d6ccbe;
+    border-radius: 18px;
+    background-color: #f0e7dc;
+    background-image: url("images/quote-leaves.jpg");
+    background-size: auto 100%;
+    background-position: right center;
+    background-repeat: no-repeat;
+    padding: 25px 38px;
+    margin-top: 5px;
+}
+
+.quote-mark {
+    color: #777b60;
+    font-size: 83px;
+    line-height: 0.9;
+    height: 78px;
+}
+
+.quote blockquote {
+    font-size: 24px;
+    line-height: 1.35;
+    font-style: italic;
+}
+
+.quote p {
+    font-size: 15px;
+    margin-top: 20px;
+}
+
 .footer {
     min-height: 104px;
     display: flex;
