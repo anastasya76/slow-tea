@@ -1,9 +1,25 @@
+.page {
+    width: 100%;
+    min-width: 1200px;
+    padding: 0 22px;
+    overflow: hidden;
+    background: #f3eadf;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 2.7fr 1fr;
+    gap: 30px;
+    margin-top: 16px;
+    align-items: start;
+}
+
 .quote {
     height: 326px;
     border: 1px solid #d6ccbe;
     border-radius: 18px;
     background-color: #f0e7dc;
-    background-image: url("images/quote-leaves.jpg");
+    background-image: url("../images/quote-leaves.jpg");
     background-size: auto 100%;
     background-position: right center;
     background-repeat: no-repeat;
